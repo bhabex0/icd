@@ -1,0 +1,8 @@
+
+{
+  "name": "INDIAN CYBER DEFENSE",
+  "description": "Premium cybersecurity services and threat intelligence for the modern era. Protecting digital assets with advanced AI and offensive security expertise.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
